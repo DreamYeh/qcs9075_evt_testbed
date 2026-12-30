@@ -1,4 +1,4 @@
-!/usr/bin/env bash
+#!/usr/bin/env bash
 set -u
 
 IFACE="${I280_ETH_IFACE:-enp5s0f0}"
